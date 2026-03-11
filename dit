@@ -1,0 +1,22 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="RCTI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/RCTI_logo_2016.png" group-title="Hiburan", RCTI
+https://1s1.rctiplus.id/anevia1/rcti-sdi.m3u8?auth_key=1773259727-3aadd6fe1e45dc4b1372908830e5bf71-0-6bf29fb7da4905c2f658e99a061766bf
+
+#EXTINF:-1 tvg-id="MNCTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/MNCTV_2015_Logo.png" group-title="Hiburan", MNCTV
+https://1s1.rctiplus.id/s-mnctv-sdi.m3u8?auth_key=1773259566-dae306c0f40acdb3df8c9321e399cdb3-0-e85010733819814f814660b131e3ae56
+
+#EXTINF:-1 tvg-id="GTV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/c/c5/GTV_Logo_2017.png/120px-GTV_Logo_2017.png" group-title="Hiburan", GTV
+https://1s1.rctiplus.id/s-gtv-sdi.m3u8?auth_key=1773259671-c30503493b46c9f6a5d65b29fde07308-0-270f0c95762802b012aee53d7ca53edb
+
+#EXTINF:-1 tvg-id="tvOne" tvg-logo="https://www.tvonenews.com/favicon.ico" group-title="Berita", tvOne Live
+https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1773244128/ei/gDqxadn3GqGKpt8PkZTw6Ag/ip/2402%3A8780%3A1014%3A4f0e%3A5904%3Aad6e%3A343b%3A9881/id/yNKvkPJl-tg.4/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/demuxed/1/maudio/1/bui/AVNa5-z3JfGeRySe8DCXNUYXX3baqKt7WWQMd7AzzQSRItNjer6ggrm97oPKKL6AqMwCs3_33CUiT05j/spc/6dlaFH4mz6sUyk-VJcIXqCUHogVmYPWYFbNx92gKUg0ll63oYquN8riZo59lDw/vprv/1/go/1/rqh/5/pacing/0/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565116%2C51565682%2C51791334/dover/13/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Cplaylist_duration%2Cmanifest_duration%2Cdemuxed%2Cmaudio%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AHEqNM4wRgIhANfpYtyAQJ9LuCnvVBPxDGXiaCZDRsWUffYwYSJUSrckAiEAuZ7S3I2I8STJT_iE9GcJZRPuCsS0YSJj6pzXCrxwxNU%3D/file/index.m3u8
+
+#EXTINF:-1 tvg-id="iNews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/INews_2023.png" group-title="Berita", iNews TV
+https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1773244653/ei/jTyxafP4IcGB2roP-aC9-A4/ip/2402%3A8780%3A1014%3A4f0e%3A5904%3Aad6e%3A343b%3A9881/id/Kz3FK5FbBz8.1/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/demuxed/1/maudio/1/bui/AVNa5-yAvC2iq6GAb67pm1_Z2WLvtVpyEPzmLmwq6_YOuaR4OknCfZBgxx81bifnpNyHAwBifxu_YDrB/spc/6dlaFJwjdI8Pmg1Xk7LZuX3VJULZtj3Qfw020bi5zQ5Qk8ZQdfp6Ya5eKJJIF7EO/vprv/1/go/1/rqh/5/reg/0/pacing/0/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565116%2C51565681%2C51791334/dover/13/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Cplaylist_duration%2Cmanifest_duration%2Cdemuxed%2Cmaudio%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AHEqNM4wRgIhAKesNNCv7jG7yeTMnortQELq0SJwJ7WRvVbzvxMp9H59AiEA17y4CXs7JRkgwGPZQop9HnayWeXMX2_iQJoqiLCnpKs%3D/file/index.m3u8
+
+#EXTINF:-1 tvg-id="RTV" tvg-logo="https://www.rtv.co.id/favicon.ico" group-title="Hiburan", RTV (Rajawali TV)
+https://op-group1-swiftservehd-1.dens.tv/h/h10/01.m3u8
+
+#EXTINF:-1 tvg-id="TransTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/02/Trans_TV_logo.png" group-title="Hiburan", Trans TV
+https://video.detik.com/transtv/smil:transtv.smil/playlist.m3u8
